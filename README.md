@@ -14,13 +14,13 @@ x install yazi
 
 ## Code insight
 
-Total: **77,914** lines of code across **1544** files in the top 5 languages.
+Total: **78,844** lines of code across **1555** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 69,344 | 1,123 | 13,828 | 1419 |
-| Lua | 4,456 | 93 | 780 | 79 |
-| Toml | 3,456 | 253 | 434 | 40 |
+| Rust | 70,254 | 1,141 | 14,027 | 1430 |
+| Lua | 4,473 | 93 | 781 | 79 |
+| Toml | 3,459 | 253 | 434 | 40 |
 | Nix | 269 | 3 | 35 | 4 |
 | Bash | 154 | 0 | 14 | 2 |
 
@@ -33,27 +33,27 @@ Total: **77,914** lines of code across **1544** files in the top 5 languages.
 ## Release
 
 - **Latest**: `nightly` (2026-09-01)
-- **Last commit**: 2026-11-22
+- **Last commit**: 2026-11-29
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 43,718 · **Forks**: 1,083 · **Open issues**: 2,076 · **Contributors**: 186
+- **Stars**: 43,740 · **Forks**: 1,085 · **Open issues**: 2,078 · **Contributors**: 186
 
 ## Totals (cumulative)
 
-- **Releases**: 33 · **Merged PRs**: 1339 · **Open PRs**: 17 · **Closed issues**: 2020 · **Open issues**: 56 · **Commits**: 1575
+- **Releases**: 33 · **Merged PRs**: 1340 · **Open PRs**: 17 · **Closed issues**: 2023 · **Open issues**: 55 · **Commits**: 1576
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 14 | 2 | 22 | 11 | 8 |
-| last60d | 2026-09-30 | 0 | 28 | 3 | 58 | 13 | 25 |
-| 90d | 2026-08-31 | 1 | 48 | 3 | 91 | 14 | 49 |
-| last180d | 2026-06-02 | 2 | 145 | 8 | 216 | 23 | 152 |
-| 360d | 2025-12-04 | 6 | 296 | 10 | 503 | 34 | 309 |
-| last720d | 2024-12-09 | 15 | 686 | 15 | 1112 | 46 | 720 |
+| 30d | 2026-10-31 | 0 | 15 | 2 | 22 | 10 | 9 |
+| last60d | 2026-10-01 | 0 | 29 | 3 | 60 | 12 | 26 |
+| 90d | 2026-09-01 | 1 | 46 | 3 | 91 | 13 | 50 |
+| last180d | 2026-06-03 | 2 | 146 | 8 | 219 | 22 | 153 |
+| 360d | 2025-12-05 | 6 | 295 | 10 | 504 | 33 | 310 |
+| last720d | 2024-12-10 | 15 | 686 | 15 | 1112 | 45 | 717 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for yazi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:17:40Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:26:28Z._
