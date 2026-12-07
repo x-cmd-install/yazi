@@ -38,22 +38,22 @@ Total: **80,014** lines of code across **1576** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 43,910 · **Forks**: 1,087 · **Open issues**: 2,084 · **Contributors**: 187
+- **Stars**: 43,948 · **Forks**: 1,088 · **Open issues**: 2,085 · **Contributors**: 187
 
 ## Totals (cumulative)
 
-- **Releases**: 33 · **Merged PRs**: 1348 · **Open PRs**: 17 · **Closed issues**: 2031 · **Open issues**: 53 · **Commits**: 1584
+- **Releases**: 33 · **Merged PRs**: 1348 · **Open PRs**: 17 · **Closed issues**: 2032 · **Open issues**: 53 · **Commits**: 1584
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 17 | 3 | 25 | 8 | 13 |
-| last60d | 2026-10-07 | 0 | 32 | 3 | 63 | 11 | 31 |
-| 90d | 2026-09-07 | 0 | 54 | 3 | 87 | 12 | 53 |
-| last180d | 2026-06-09 | 2 | 149 | 8 | 221 | 21 | 155 |
-| 360d | 2025-12-11 | 6 | 297 | 10 | 506 | 31 | 314 |
-| last720d | 2024-12-16 | 14 | 684 | 15 | 1099 | 42 | 717 |
+| 30d | 2026-11-07 | 0 | 17 | 3 | 25 | 8 | 13 |
+| last60d | 2026-10-08 | 0 | 32 | 3 | 61 | 9 | 31 |
+| 90d | 2026-09-08 | 0 | 52 | 3 | 87 | 12 | 53 |
+| last180d | 2026-06-10 | 2 | 146 | 8 | 221 | 20 | 155 |
+| 360d | 2025-12-12 | 6 | 297 | 10 | 505 | 31 | 314 |
+| last720d | 2024-12-17 | 14 | 683 | 15 | 1098 | 42 | 714 |
 
 ## Release assets
 
@@ -77,6 +77,19 @@ Total: **80,014** lines of code across **1576** files in the top 5 languages.
 | [yazi-x86_64-unknown-linux-musl.deb](https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-x86_64-unknown-linux-musl.deb) | 10.2 MiB | `native/linux/x64/musl` |
 | [yazi-x86_64-unknown-linux-musl.zip](https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-x86_64-unknown-linux-musl.zip) | 14.0 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **103** distros on [repology.org](https://repology.org/project/yazi). **59** are ✅ on the latest upstream release, **35** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `26.9.1` | ✅ latest |
+| Homebrew | `26.9.1` | ✅ latest |
+| Nix unstable | `26.9.1` | ✅ latest |
+| Void | `26.9.1` | ✅ latest |
+| Alpine edge | `26.9.1` | ✅ latest |
+| openSUSE Tumbleweed | `26.8.15` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for yazi lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `yazi` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -86,4 +99,4 @@ Install metadata for yazi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:11:21Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:22:48Z._
