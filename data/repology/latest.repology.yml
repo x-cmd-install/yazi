@@ -1,25 +1,10 @@
-- repo: chimera
-  subrepo: user
-  srcname: yazi
-  binname: yazi-doc
-  visiblename: yazi-doc
-  version: 26.9.1
-  origversion: 26.9.1-r0
-  status: newest
-  summary: Terminal file manager (documentation)
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: yazi
-  binname: yazi
-  visiblename: yazi
-  version: 26.9.1
-  origversion: 26.9.1-2
-  status: newest
-  summary: Blazing fast terminal file manager written in Rust, based on async I/O
-  licenses:
-    - MIT
+- repo: crates_io
+  srcname: yazi-fm
+  visiblename: yazi-fm
+  version: 26.5.6
+  origversion: null
+  status: outdated
+  summary: Yazi file manager
 - repo: aerynos
   srcname: yazi
   visiblename: yazi
@@ -120,17 +105,6 @@
     - matthias@ahouansou.cz
   licenses:
     - MIT
-- repo: artix
-  subrepo: world
-  srcname: yazi
-  binname: yazi
-  visiblename: yazi
-  version: 26.9.1
-  origversion: 26.9.1-2
-  status: newest
-  summary: Blazing fast terminal file manager written in Rust, based on async I/O
-  licenses:
-    - MIT
 - repo: alpine_3_23
   subrepo: community
   srcname: yazi
@@ -170,14 +144,6 @@
     - matthias@ahouansou.cz
   licenses:
     - MIT
-- repo: pacstall
-  srcname: yazi-git
-  binname: yazi-git
-  visiblename: yazi-git
-  version: af685064
-  origversion: af685064-1
-  status: rolling
-  summary: Blazing fast terminal file manager written in Rust
 - repo: alpine_3_23
   subrepo: community
   srcname: yazi
@@ -269,17 +235,6 @@
     - hannes@hannesbraun.net
   licenses:
     - MIT
-- repo: stalix
-  srcname: bin/yazi/unwrap
-  binname: bin/yazi
-  visiblename: bin/yazi
-  version: 26.9.1
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
 - repo: alpine_3_24
   subrepo: community
   srcname: yazi
@@ -293,13 +248,91 @@
     - hannes@hannesbraun.net
   licenses:
     - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: yazi
+  binname: yazi
+  visiblename: yazi
+  version: 26.9.1
+  origversion: 26.9.1-r1
+  status: newest
+  summary: Blazing fast terminal file manager written in Rust, based on async I/O
+  maintainers:
+    - hannes@hannesbraun.net
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: yazi
+  binname: yazi-bash-completion
+  visiblename: yazi-bash-completion
+  version: 26.9.1
+  origversion: 26.9.1-r1
+  status: newest
+  summary: Bash completions for yazi
+  maintainers:
+    - hannes@hannesbraun.net
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: yazi
+  binname: yazi-cli
+  visiblename: yazi-cli
+  version: 26.9.1
+  origversion: 26.9.1-r1
+  status: newest
+  summary: Blazing fast terminal file manager written in Rust, based on async I/O - CLI
+  maintainers:
+    - hannes@hannesbraun.net
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: yazi
+  binname: yazi-doc
+  visiblename: yazi-doc
+  version: 26.9.1
+  origversion: 26.9.1-r1
+  status: newest
+  summary: Blazing fast terminal file manager written in Rust, based on async I/O (documentation)
+  maintainers:
+    - hannes@hannesbraun.net
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: yazi
+  binname: yazi-fish-completion
+  visiblename: yazi-fish-completion
+  version: 26.9.1
+  origversion: 26.9.1-r1
+  status: newest
+  summary: Fish completions for yazi
+  maintainers:
+    - hannes@hannesbraun.net
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: yazi
+  binname: yazi-zsh-completion
+  visiblename: yazi-zsh-completion
+  version: 26.9.1
+  origversion: 26.9.1-r1
+  status: newest
+  summary: Zsh completions for yazi
+  maintainers:
+    - hannes@hannesbraun.net
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: community
   srcname: yazi
   binname: yazi
   visiblename: yazi
   version: 26.9.1
-  origversion: 26.9.1-r0
+  origversion: 26.9.1-r1
   status: newest
   summary: Blazing fast terminal file manager written in Rust, based on async I/O
   maintainers:
@@ -312,7 +345,7 @@
   binname: yazi-bash-completion
   visiblename: yazi-bash-completion
   version: 26.9.1
-  origversion: 26.9.1-r0
+  origversion: 26.9.1-r1
   status: newest
   summary: Bash completions for yazi
   maintainers:
@@ -325,7 +358,7 @@
   binname: yazi-cli
   visiblename: yazi-cli
   version: 26.9.1
-  origversion: 26.9.1-r0
+  origversion: 26.9.1-r1
   status: newest
   summary: Blazing fast terminal file manager written in Rust, based on async I/O - CLI
   maintainers:
@@ -338,7 +371,7 @@
   binname: yazi-doc
   visiblename: yazi-doc
   version: 26.9.1
-  origversion: 26.9.1-r0
+  origversion: 26.9.1-r1
   status: newest
   summary: Blazing fast terminal file manager written in Rust, based on async I/O (documentation)
   maintainers:
@@ -351,7 +384,7 @@
   binname: yazi-fish-completion
   visiblename: yazi-fish-completion
   version: 26.9.1
-  origversion: 26.9.1-r0
+  origversion: 26.9.1-r1
   status: newest
   summary: Fish completions for yazi
   maintainers:
@@ -364,7 +397,7 @@
   binname: yazi-zsh-completion
   visiblename: yazi-zsh-completion
   version: 26.9.1
-  origversion: 26.9.1-r0
+  origversion: 26.9.1-r1
   status: newest
   summary: Zsh completions for yazi
   maintainers:
@@ -436,12 +469,23 @@
   srcname: yazi-git
   binname: yazi-git
   visiblename: yazi-git
-  version: 26.5.6.r47.gc92c4ab
-  origversion: 26.5.6.r47.gc92c4ab-2
+  version: 26.9.1.r60.gd827362
+  origversion: 26.9.1.r60.gd827362-1
   status: rolling
   summary: Blazing fast terminal file manager written in Rust, based on async I/O
   maintainers:
     - xiota@aur
+  licenses:
+    - MIT
+- repo: artix
+  subrepo: world
+  srcname: yazi
+  binname: yazi
+  visiblename: yazi
+  version: 26.9.1
+  origversion: 26.9.1-2
+  status: newest
+  summary: Blazing fast terminal file manager written in Rust, based on async I/O
   licenses:
     - MIT
 - repo: chimera
@@ -464,6 +508,17 @@
   origversion: 26.9.1-r0
   status: newest
   summary: Terminal file manager (bash completions)
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: user
+  srcname: yazi
+  binname: yazi-doc
+  visiblename: yazi-doc
+  version: 26.9.1
+  origversion: 26.9.1-r0
+  status: newest
+  summary: Terminal file manager (documentation)
   licenses:
     - MIT
 - repo: chimera
@@ -506,13 +561,6 @@
   origversion: null
   status: newest
   summary: "\U0001F4A5 Blazing fast terminal file manager written in Rust, based on async I/O."
-- repo: crates_io
-  srcname: yazi-fm
-  visiblename: yazi-fm
-  version: 26.5.6
-  origversion: null
-  status: outdated
-  summary: Yazi file manager
 - repo: freebsd
   srcname: sysutils/yazi
   binname: yazi
@@ -795,6 +843,17 @@
   summary: Blazing fast terminal file manager written in Rust, based on async I/O
   licenses:
     - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: yazi
+  binname: yazi
+  visiblename: yazi
+  version: 26.9.1
+  origversion: 26.9.1-2
+  status: newest
+  summary: Blazing fast terminal file manager written in Rust, based on async I/O
+  licenses:
+    - MIT
 - repo: msys2_clang64
   srcname: mingw-w64-yazi
   binname: mingw-w64-clang-x86_64-yazi
@@ -979,6 +1038,38 @@
     - i@xyenon.bid
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: yazi
+  visiblename: yazi
+  version: 26.9.1
+  origversion: null
+  status: newest
+  summary: Blazing fast terminal file manager written in Rust, based on async I/O
+  maintainers:
+    - fedi.jamoussi@protonmail.ch
+    - khaneliman12@gmail.com
+    - linsui555@gmail.com
+    - mail@beyermatthias.de
+    - uncenter@uncenter.dev
+    - i@xyenon.bid
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: yazi-unwrapped
+  visiblename: yazi
+  version: 26.9.1
+  origversion: null
+  status: newest
+  summary: Blazing fast terminal file manager written in Rust, based on async I/O
+  maintainers:
+    - fedi.jamoussi@protonmail.ch
+    - khaneliman12@gmail.com
+    - linsui555@gmail.com
+    - mail@beyermatthias.de
+    - uncenter@uncenter.dev
+    - i@xyenon.bid
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: yazi
   visiblename: yazi
@@ -1062,17 +1153,14 @@
     - MIT
   categories:
     - Productivity/Text/Utilities
-- repo: parabola
-  subrepo: extra
-  srcname: yazi
-  binname: yazi
-  visiblename: yazi
-  version: 26.9.1
-  origversion: 26.9.1-2
-  status: newest
-  summary: Blazing fast terminal file manager written in Rust, based on async I/O
-  licenses:
-    - MIT
+- repo: pacstall
+  srcname: yazi-git
+  binname: yazi-git
+  visiblename: yazi-git
+  version: d8273628
+  origversion: d8273628-1
+  status: rolling
+  summary: Blazing fast terminal file manager written in Rust
 - repo: pkgsrc_2026_2
   srcname: sysutils/yazi
   binname: yazi
@@ -1174,6 +1262,17 @@
     - MIT
   categories:
     - debug
+- repo: stalix
+  srcname: bin/yazi/unwrap
+  binname: bin/yazi
+  visiblename: bin/yazi
+  version: 26.9.1
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
 - repo: stalix_dev
   srcname: bin/yazi/unwrap
   binname: bin/yazi
