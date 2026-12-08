@@ -14,13 +14,13 @@ x install yazi
 
 ## 代码洞察
 
-合计: **80,014** 行代码（覆盖前 5 种语言、共 **1576** 个文件）。
+合计: **80,044** 行代码（覆盖前 5 种语言、共 **1580** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 71,174 | 1,153 | 14,238 | 1446 |
+| Rust | 71,214 | 1,153 | 14,261 | 1450 |
 | Lua | 4,710 | 95 | 834 | 84 |
-| Toml | 3,472 | 253 | 435 | 40 |
+| Toml | 3,462 | 253 | 435 | 40 |
 | Nix | 269 | 3 | 35 | 4 |
 | Bash | 154 | 0 | 14 | 2 |
 
@@ -33,27 +33,27 @@ x install yazi
 ## 发布
 
 - **最新版本**: `nightly` (2026-09-01)
-- **最近提交**: 2026-12-06
+- **最近提交**: 2026-12-07
 - **Release 含资产**: 17 个
 
 ## 流行度
 
-- **Star**: 43,948 · **Fork**: 1,088 · **开放 issue**: 2,085 · **贡献者**: 187
+- **Star**: 43,992 · **Fork**: 1,089 · **开放 issue**: 2,085 · **贡献者**: 188
 
 ## 累计统计
 
-- **发布数**: 33 · **已合并 PR**: 1348 · **开放 PR**: 17 · **已关闭 issue**: 2032 · **开放 issue**: 53 · **提交数**: 1584
+- **发布数**: 33 · **已合并 PR**: 1350 · **开放 PR**: 17 · **已关闭 issue**: 2034 · **开放 issue**: 51 · **提交数**: 1586
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 0 | 17 | 3 | 25 | 8 | 13 |
-| last60d | 2026-10-08 | 0 | 32 | 3 | 61 | 9 | 31 |
-| 90d | 2026-09-08 | 0 | 52 | 3 | 87 | 12 | 53 |
-| last180d | 2026-06-10 | 2 | 146 | 8 | 221 | 20 | 155 |
-| 360d | 2025-12-12 | 6 | 297 | 10 | 505 | 31 | 314 |
-| last720d | 2024-12-17 | 14 | 683 | 15 | 1098 | 42 | 714 |
+| 30d | 2026-11-08 | 0 | 19 | 3 | 27 | 6 | 15 |
+| last60d | 2026-10-09 | 0 | 33 | 3 | 63 | 7 | 33 |
+| 90d | 2026-09-09 | 0 | 54 | 3 | 87 | 10 | 55 |
+| last180d | 2026-06-11 | 2 | 147 | 7 | 223 | 18 | 157 |
+| 360d | 2025-12-13 | 6 | 298 | 10 | 507 | 29 | 316 |
+| last720d | 2024-12-18 | 14 | 684 | 15 | 1100 | 40 | 715 |
 
 ## Release 资产
 
@@ -77,19 +77,6 @@ x install yazi
 | [yazi-x86_64-unknown-linux-musl.deb](https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-x86_64-unknown-linux-musl.deb) | 10.2 MiB | `native/linux/x64/musl` |
 | [yazi-x86_64-unknown-linux-musl.zip](https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-x86_64-unknown-linux-musl.zip) | 14.0 MiB | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/yazi) 上共有 **103** 个发行版报告此项目。**59** 个 ✅ 已是最新上游版本，**35** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `26.9.1` | ✅ latest |
-| Homebrew | `26.9.1` | ✅ latest |
-| Nix unstable | `26.9.1` | ✅ latest |
-| Void | `26.9.1` | ✅ latest |
-| Alpine edge | `26.9.1` | ✅ latest |
-| openSUSE Tumbleweed | `26.8.15` | ⚠️ outdated |
-
 ## 改进这些数据
 
 yazi 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `yazi` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -99,4 +86,4 @@ yazi 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261207.yml` · 2026-12-07T09:22:49Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T11:54:01Z._
