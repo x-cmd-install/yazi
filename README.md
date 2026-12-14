@@ -14,11 +14,11 @@ x install yazi
 
 ## Code insight
 
-Total: **80,388** lines of code across **1586** files in the top 5 languages.
+Total: **80,392** lines of code across **1586** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 71,541 | 1,156 | 14,369 | 1456 |
+| Rust | 71,545 | 1,157 | 14,373 | 1456 |
 | Lua | 4,727 | 95 | 838 | 84 |
 | Toml | 3,462 | 253 | 435 | 40 |
 | Nix | 269 | 3 | 35 | 4 |
@@ -38,22 +38,22 @@ Total: **80,388** lines of code across **1586** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 44,116 · **Forks**: 1,094 · **Open issues**: 2,092 · **Contributors**: 187
+- **Stars**: 44,145 · **Forks**: 1,094 · **Open issues**: 2,092 · **Contributors**: 187
 
 ## Totals (cumulative)
 
-- **Releases**: 33 · **Merged PRs**: 1354 · **Open PRs**: 16 · **Closed issues**: 2045 · **Open issues**: 47 · **Commits**: 1590
+- **Releases**: 33 · **Merged PRs**: 1354 · **Open PRs**: 16 · **Closed issues**: 2046 · **Open issues**: 46 · **Commits**: 1590
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 19 | 2 | 28 | 1 | 19 |
-| last60d | 2026-10-14 | 0 | 35 | 2 | 65 | 5 | 33 |
-| 90d | 2026-09-14 | 0 | 55 | 2 | 92 | 7 | 53 |
-| last180d | 2026-06-16 | 2 | 149 | 6 | 229 | 15 | 149 |
-| 360d | 2025-12-18 | 6 | 299 | 9 | 509 | 26 | 315 |
-| last720d | 2024-12-23 | 13 | 683 | 14 | 1097 | 36 | 711 |
+| 30d | 2026-11-14 | 0 | 19 | 2 | 27 | 1 | 19 |
+| last60d | 2026-10-15 | 0 | 34 | 2 | 66 | 4 | 33 |
+| 90d | 2026-09-15 | 0 | 54 | 2 | 92 | 6 | 53 |
+| last180d | 2026-06-17 | 2 | 149 | 6 | 229 | 14 | 149 |
+| 360d | 2025-12-19 | 6 | 298 | 9 | 507 | 25 | 315 |
+| last720d | 2024-12-24 | 13 | 681 | 14 | 1097 | 35 | 710 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for yazi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T15:07:53Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:22:47Z._
