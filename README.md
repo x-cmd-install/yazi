@@ -38,22 +38,22 @@ Total: **82,344** lines of code across **1632** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 44,412 · **Forks**: 1,098 · **Open issues**: 2,106 · **Contributors**: 187
+- **Stars**: 44,424 · **Forks**: 1,099 · **Open issues**: 2,110 · **Contributors**: 187
 
 ## Totals (cumulative)
 
-- **Releases**: 33 · **Merged PRs**: 1365 · **Open PRs**: 13 · **Closed issues**: 2063 · **Open issues**: 43 · **Commits**: 1601
+- **Releases**: 33 · **Merged PRs**: 1366 · **Open PRs**: 13 · **Closed issues**: 2065 · **Open issues**: 45 · **Commits**: 1602
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 23 | 0 | 23 | 5 | 19 |
-| last60d | 2026-11-01 | 0 | 37 | 1 | 51 | 6 | 36 |
-| 90d | 2026-10-02 | 0 | 53 | 1 | 94 | 6 | 52 |
-| last180d | 2026-07-04 | 2 | 141 | 2 | 223 | 9 | 150 |
-| 360d | 2026-01-05 | 4 | 295 | 6 | 494 | 22 | 312 |
-| last720d | 2025-01-10 | 13 | 672 | 11 | 1068 | 32 | 702 |
+| 30d | 2026-12-02 | 0 | 21 | 0 | 23 | 7 | 20 |
+| last60d | 2026-11-02 | 0 | 36 | 1 | 53 | 8 | 37 |
+| 90d | 2026-10-03 | 0 | 51 | 1 | 96 | 8 | 53 |
+| last180d | 2026-07-05 | 2 | 141 | 2 | 225 | 10 | 151 |
+| 360d | 2026-01-06 | 4 | 294 | 6 | 494 | 22 | 313 |
+| last720d | 2025-01-11 | 13 | 673 | 11 | 1070 | 34 | 702 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for yazi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:34:11Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:53:26Z._
