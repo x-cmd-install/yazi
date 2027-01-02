@@ -1,0 +1,163 @@
+about:
+  description: "💥 Blazing fast terminal file manager written in Rust, based on async I/O."
+  license: MIT
+  homepage: https://yazi-rs.github.io
+  head: 7bce957
+  archived: false
+  latestVersion: "nightly"
+  latestRelease: "v26.9.1"
+  latestPrerelease: "nightly"
+  collectedAt: 2027-01-02T07:28:46Z
+timeline:
+  created: 2023-07-08
+  lastCommit: 2026-12-31
+  lastVersion: 2024-08-07
+  lastRelease: 2026-09-01
+  lastPrerelease: 2024-08-07
+popularity:
+  star: 44441
+  watcher: 96
+  fork: 1100
+  release: 33
+  contributor: 187
+  pullRequest: 1623
+  issue: 2111
+language:
+  Rust: 2391943
+  Lua: 138784
+  Nix: 6853
+  Shell: 5358
+  PowerShell: 1279
+  Elvish: 1195
+  Nushell: 1113
+  AppleScript: 248
+  RenderScript: 1
+totalBytes: 2546774
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 0
+    mergedPR: 19
+    openPR: 0
+    closedIssue: 23
+    openIssue: 7
+    commit: 20
+  last60d:
+    since: 2026-11-03
+    release: 0
+    mergedPR: 36
+    openPR: 1
+    closedIssue: 52
+    openIssue: 8
+    commit: 37
+  last90d:
+    since: 2026-10-04
+    release: 0
+    mergedPR: 51
+    openPR: 1
+    closedIssue: 97
+    openIssue: 8
+    commit: 53
+  last180d:
+    since: 2026-07-06
+    release: 2
+    mergedPR: 140
+    openPR: 2
+    closedIssue: 225
+    openIssue: 10
+    commit: 151
+  last360d:
+    since: 2026-01-07
+    release: 4
+    mergedPR: 291
+    openPR: 6
+    closedIssue: 492
+    openIssue: 22
+    commit: 313
+  last720d:
+    since: 2025-01-12
+    release: 13
+    mergedPR: 673
+    openPR: 11
+    closedIssue: 1069
+    openIssue: 34
+    commit: 700
+total:
+  release: 33
+  mergedPR: 1366
+  openPR: 13
+  closedIssue: 2066
+  openIssue: 45
+  commit: 1602
+---
+path: /home/runner/.x-repo/github.com/sxyazi/yazi
+collectedAt: 2027-01-02T07:28:47Z
+loc:
+  Rust:
+    code: 73279
+    comments: 1202
+    blanks: 14839
+    files: 1498
+  Lua:
+    code: 4907
+    comments: 96
+    blanks: 883
+    files: 87
+  Toml:
+    code: 3500
+    comments: 254
+    blanks: 439
+    files: 41
+  Nix:
+    code: 269
+    comments: 3
+    blanks: 35
+    files: 4
+  Bash:
+    code: 154
+    comments: 0
+    blanks: 14
+    files: 2
+  Yaml:
+    code: 142
+    comments: 17
+    blanks: 6
+    files: 1
+  Elvish:
+    code: 40
+    comments: 0
+    blanks: 4
+    files: 2
+  PowerShell:
+    code: 32
+    comments: 0
+    blanks: 4
+    files: 2
+  Sh:
+    code: 18
+    comments: 4
+    blanks: 8
+    files: 2
+  Fish:
+    code: 2
+    comments: 0
+    blanks: 0
+    files: 2
+  Json:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 2157
+    blanks: 439
+    files: 37
+total:
+  code: 82345
+  comments: 4014
+  blanks: 16685
+  files: 1679
+---
+
+---
